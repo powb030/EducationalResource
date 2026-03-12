@@ -1,0 +1,331 @@
+* {
+  margin: 0;
+  padding: 0;
+  box-sizing: border-box;
+}
+
+/* Navbar */
+.navbar {
+  position: sticky;
+  top: 0;
+  z-index: 999;
+}
+
+.navbar-brand {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+}
+
+nav .nav-link {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 16px;
+  line-height: 24px;
+  letter-spacing: 1px;
+  color: white;
+  transition: 0.3s;
+}
+
+nav .nav-link:hover {
+  color: #00e5ff;
+}
+
+/* Introduction */
+#introduction {
+  width: 100%;
+  height: 80vh;
+  background:
+    linear-gradient(rgba(0, 0, 0, 0.55), rgba(0, 20, 40, 0.75)),
+    url('./images/introduction-bg.jpg') center/cover no-repeat;
+  background-size: cover;
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  text-align: center;
+  color: white;
+}
+
+#introduction .name-text {
+  font-family: 'Poppins', sans-serif;
+  font-size: 4rem;
+  font-weight: bold;
+  color: #ffffff;
+  text-shadow: 0 0 30px rgba(0, 229, 255, 0.4);
+  transition: 0.3s;
+}
+
+#introduction p {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1.2rem;
+  color: #d0f4f4;
+  line-height: 1.6;
+  transition: 0.3s;
+}
+
+.btn{
+ background: #00897b; 
+}
+
+/* ---------- Featured / Category Cards ---------- */
+#featured, #categories-section {
+  background: #071a1a;
+  padding: 5rem 0;
+}
+
+.section-label {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 1rem;
+  font-weight: 700;
+  letter-spacing: 0.18em;
+  text-transform: uppercase;
+  color: #ffffff;
+  margin-bottom: 0.5rem;
+  background: none;
+  padding: 0;
+}
+
+.browse-label {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: #00e5ff;
+  margin-bottom: 0.75rem;
+}
+
+.browse-desc {
+  color: #a8d8d8;
+  font-size: 0.92rem;
+  line-height: 1.75;
+}
+
+.category-card {
+  background: #0d2e35;
+  border: 1px solid rgba(0, 229, 255, 0.25);
+  border-radius: 12px;
+  overflow: hidden;
+  display: flex;
+  flex-direction: column;
+  height: 100%;
+  transition: transform 0.25s ease, border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.category-card:hover {
+  transform: translateY(-5px);
+}
+
+.category-card .card-img-wrap {
+  height: 160px;
+  background: #0a2228;
+  border-bottom: 1px solid rgba(0, 229, 255, 0.15);
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  overflow: hidden;
+}
+
+.category-card .card-img-wrap img {
+  max-height: 120px;
+  max-width: 90%;
+  object-fit: contain;
+  transition: transform 0.3s ease;
+}
+
+.category-card:hover .card-img-wrap img {
+  transform: scale(1.06);
+}
+
+.category-card .card-body-inner {
+  padding: 1rem 1rem 1.1rem;
+  display: flex;
+  flex-direction: column;
+  flex-grow: 1;
+}
+
+.category-card h6 {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 0.82rem;
+  color: #ffffff;
+  margin-bottom: 0.4rem;
+  letter-spacing: 0.02em;
+}
+
+.category-card p {
+  color: #a8d8d8;
+  font-size: 0.78rem;
+  line-height: 1.6;
+  flex-grow: 1;
+  margin-bottom: 0.85rem;
+}
+
+.btn-read-more {
+  font-family: 'Open Sans', sans-serif;
+  font-weight: 700;
+  font-size: 0.7rem;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  color: #ffffff;
+  border: none;
+  background: #00897b;
+  padding: 0.5rem 0;
+  border-radius: 5px;
+  width: 100%;
+  text-align: center;
+  text-decoration: none;
+  display: block;
+  transition: background 0.2s ease, transform 0.2s ease;
+}
+
+.btn-read-more:hover {
+  background: #00bfa5;
+  color: #ffffff;
+  transform: scale(1.03);
+}
+
+.section-divider {
+  border: none;
+  border-top: 2px solid #00897b !important;
+  margin: 0;
+  opacity: 1 !important;
+}
+
+
+/*Resources*/
+
+html { scroll-padding-top: 70px; }
+
+#resources {
+  background: #071a1a;
+  padding: 5rem 0;
+}
+
+.resource-group {
+  margin-bottom: 2.5rem;
+}
+
+.resource-group-title {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 1rem;
+  color: #00e5ff;
+  text-transform: uppercase;
+  letter-spacing: 0.12em;
+  border-bottom: 1px solid rgba(0,229,255,0.2);
+  padding-bottom: 0.5rem;
+  margin-bottom: 1rem;
+}
+
+.resource-list {
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.resource-list li {
+  padding: 0.6rem 0;
+  border-bottom: 1px solid rgba(0,229,255,0.07);
+  display: flex;
+  align-items: center;
+  gap: 0.65rem;
+}
+
+.resource-list li:last-child { border-bottom: none; }
+
+.resource-list li::before {
+  content: '▸';
+  color: #00e5ff;
+  font-size: 0.7rem;
+  flex-shrink: 0;
+}
+
+.resource-list li a {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.92rem;
+  color: #c0dada;
+  text-decoration: none;
+  transition: color 0.2s;
+  flex: 1;
+}
+
+.resource-list li a:hover { color: #00e5ff; }
+
+.resource-type {
+  font-size: 0.65rem;
+  font-weight: 700;
+  font-family: 'Open Sans', sans-serif;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+  padding: 0.15rem 0.5rem;
+  border-radius: 10px;
+  flex-shrink: 0;
+}
+
+.type-pdf {
+  background: rgba(255,82,82,0.12);
+  border: 1px solid rgba(255,82,82,0.3);
+  color: #ff5252;
+}
+
+.type-video {
+  background: rgba(0,200,83,0.12);
+  border: 1px solid rgba(0,200,83,0.3);
+  color: #00c853;
+}
+
+.type-notes {
+  background: rgba(255,171,0,0.12);
+  border: 1px solid rgba(255,171,0,0.3);
+  color: #ffab00;
+}
+
+.type-exercise {
+  background: rgba(0,229,255,0.1);
+  border: 1px solid rgba(0,229,255,0.25);
+  color: #00e5ff;
+}
+
+
+/*Footer*/
+
+.footer-brand {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 800;
+  font-size: 1.5rem;
+  color: #00e5ff;
+}
+
+.footer-heading {
+  font-family: 'Poppins', sans-serif;
+  font-weight: 700;
+  font-size: 0.95rem;
+  color: #ffffff;
+  letter-spacing: 0.08em;
+  text-transform: uppercase;
+}
+
+.footer-text {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.88rem;
+  color: #8ab8b8;
+  line-height: 1.8;
+}
+
+.footer-link {
+  font-family: 'Open Sans', sans-serif;
+  font-size: 0.88rem;
+  color: #8ab8b8;
+  text-decoration: none;
+  transition: color 0.2s;
+}
+
+.footer-link:hover {
+  color: #00e5ff;
+}
+
+.class{
+    font-family: 'Poppins', sans-serif;
+    font-weight: 800;
+    font-size: 1.5rem;
+    color: #00e5ff;
+  }
+}

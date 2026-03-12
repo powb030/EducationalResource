@@ -1,0 +1,384 @@
+<!DOCTYPE html>
+<html>
+<head>
+	<meta charset="utf-8">
+	<meta name="viewport" content="width=device-width, initial-scale=1">
+	<title></title>
+
+	<!-- Bootstrap CSS -->
+	<link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.8/dist/css/bootstrap.min.css" rel="stylesheet" integrity="sha384-sRIl4kxILFvY47J16cr9ZwB07vP4J8+LH7qKQnuqkuIAvNWLzeN8tE5YBujZqJLB" crossorigin="anonymous">
+
+	<!-- CSS styling -->
+	<link rel="stylesheet" type="text/css" href="./index.css">
+
+	<!-- Google font Poppins -->
+	<link rel="preconnect" href="https://fonts.googleapis.com">
+	<link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+	<link href="https://fonts.googleapis.com/css2?family=Poppins:wght@400;600;700&family=Open+Sans:wght@400;500&family=Montserrat:wght@500;600&display=swap" rel="stylesheet">
+</head>
+<body>
+
+	<!-- Navbar -->
+
+	<nav id="home" class="navbar navbar-expand-lg bg-dark px-md-5">
+	  <div class="container-fluid">
+
+	    <a class="navbar-brand" href="#home">
+	      <h1 class="mb-0 text-white me-3">StudySphere</h1>
+	    </a>
+
+	    <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+	      <span class="navbar-toggler-icon"></span>
+	    </button>
+
+	    <div class="collapse navbar-collapse" id="navbarNav">
+	      <ul class="navbar-nav ms-auto">
+
+	        <li class="nav-item">
+	          <a class="nav-link text-white" href="#home">Home</a>
+	        </li>
+
+	        <li class="nav-item">
+	          <a class="nav-link text-white" href="#featured">Featured</a>
+	        </li>
+
+	        <li class="nav-item">
+	          <a class="nav-link text-white" href="#categories">Categories</a>
+	        </li>
+
+	        <li class="nav-item">
+	          <a class="nav-link text-white" href="#about">About</a>
+	        </li>
+
+	      </ul>
+	    </div>
+
+	  </div>
+	</nav>
+
+	<!-- Introduction  -->
+
+	<section id="introduction" class="d-flex justify-content-center align-items-center text-center">
+	  <div class="container">
+	    <div class="row">
+	      <div class="col">
+	        <h1 class="name-text">StudySphere - Smart Learning Hub</h1>
+	        <p class="lead">Welcome to StudySphere, a smart learning hub designed to help students access educational resources easily and efficiently. Our platform provides organized study materials, tutorials, and helpful tools that support productivity and better learning. Whether you're reviewing lessons or exploring new topics, StudySphere brings everything you need together in one place.</p>
+	        <a href="#categories" class="btn btn-dark btn-lg mt-3">Get Started!</a>
+	      </div>
+	    </div>
+	  </div>
+	</section>
+
+	<!-- Featured -->
+
+	<section id="featured" class="py-5">
+	   <div class="container">
+	     <div class="row g-4 align-items-stretch">
+	
+	       <!-- LEFT: Browse by Category -->
+	       <div class="col-12 col-lg-3 d-flex flex-column justify-content-start pt-2">
+	         <p class="section-label">Featured</p>
+	         <h2 class="browse-label">Browse by<br>Category:</h2>
+	         <p class="browse-desc">
+	           Discover our featured learning resources carefully selected to help you build strong foundational knowledge across different subjects.
+	         </p>
+	       </div>
+	
+	       <!-- RIGHT: 4 Category Cards -->
+	       <div class="col-12 col-lg-9">
+	         <div class="row g-3 h-100">
+	
+	           <!-- Card 1 — HTML & CSS Fundamentals -->
+	           <div class="col-6 col-md-3">
+	             <div class="category-card">
+	               <div class="card-img-wrap">
+	                 <img src="./images/html-css.png" alt="Keyboards" />
+	               </div>
+	               <div class="card-body-inner">
+	                 <h6>HTML & CSS Fundamentals</h6>
+	                 <p>Beginner-friendly guide to building and designing websites.</p>
+	                 <a href="#" class="btn-read-more">Read More</a>
+	               </div>
+	             </div>
+	           </div>
+	
+	           <!-- Card 2 — JavaScript Basics -->
+	           <div class="col-6 col-md-3">
+	             <div class="category-card">
+	               <div class="card-img-wrap">
+	                 <img src="./images/js.png" alt="Headsets" />
+	               </div>
+	               <div class="card-body-inner">
+	                 <h6>JavaScript Basics</h6>
+	                 <p>Learn the core concepts of web programming.</p>
+	                 <a href="#" class="btn-read-more">Read More</a>
+	               </div>
+	             </div>
+	           </div>
+	
+	           <!-- Card 3 — Algebra Study Guide -->
+	           <div class="col-6 col-md-3">
+	             <div class="category-card">
+	               <div class="card-img-wrap">
+	                 <img src="./images/algebra.jpg" alt="Mice" />
+	               </div>
+	               <div class="card-body-inner">
+	                 <h6>Algebra Study Guide</h6>
+	                 <p>Essential formulas and problem-solving techniques.</p>
+	                 <a href="#" class="btn-read-more">Read More</a>
+	               </div>
+	             </div>
+	           </div>
+	
+	           <!-- Card 4 — Science Video Lessons -->
+	           <div class="col-6 col-md-3">
+	             <div class="category-card">
+	               <div class="card-img-wrap">
+	                 <img src="./images/science.png" alt="Monitors" />
+	               </div>
+	               <div class="card-body-inner">
+	                 <h6>Science Video Lessons</h6>
+	                 <p>Interactive videos to simplify complex scientific concepts.</p>
+	                 <a href="#" class="btn-read-more">Read More</a>
+	               </div>
+	             </div>
+	           </div>
+	
+	         </div>
+	       </div>
+	
+	     </div>
+	   </div>
+	 </section>
+
+	 <hr class="section-divider">
+
+	 <!-- Category -->
+	 <section id="categories-section" class="py-5">
+	   <div class="container">
+	     <div class="mb-4">
+	       <p class="section-label">Categories</p>
+	       <h2 class="browse-label">Browse by Category:</h2>
+	     </div>
+
+	     <div id="categories" class="row g-3">
+
+	       <!-- Card 1 — Programming -->
+	       <div class="col-6 col-md-3">
+	         <div class="category-card">
+	           <div class="card-img-wrap">
+	             <img src="./images/programming.png" alt="Programming" />
+	           </div>
+	           <div class="card-body-inner">
+	             <h6>Programming</h6>
+	             <p>Learn to code and build apps, websites, and software from scratch.</p>
+	             <a href="#" class="btn-read-more">View Resource</a>
+	           </div>
+	         </div>
+	       </div>
+
+	       <!-- Card 2 — Mathematics -->
+	       <div class="col-6 col-md-3">
+	         <div class="category-card">
+	           <div class="card-img-wrap">
+	             <img src="./images/math.png" alt="Mathematics" />
+	           </div>
+	           <div class="card-body-inner">
+	             <h6>Mathematics</h6>
+	             <p>Master formulas, problem-solving, and essential math concepts.</p>
+	             <a href="#" class="btn-read-more">View Resource</a>
+	           </div>
+	         </div>
+	       </div>
+
+	       <!-- Card 3 — Science -->
+	       <div class="col-6 col-md-3">
+	         <div class="category-card">
+	           <div class="card-img-wrap">
+	             <img src="./images/science-category.png" alt="Science" />
+	           </div>
+	           <div class="card-body-inner">
+	             <h6>Science</h6>
+	             <p>Explore physics, chemistry, biology, and the wonders of the universe.</p>
+	             <a href="#" class="btn-read-more">View Resource</a>
+	           </div>
+	         </div>
+	       </div>
+
+	       <!-- Card 4 — Language Learning -->
+	       <div class="col-6 col-md-3">
+	         <div class="category-card">
+	           <div class="card-img-wrap">
+	             <img src="./images/language.png" alt="Language Learning" />
+	           </div>
+	           <div class="card-body-inner">
+	             <h6>Language Learning</h6>
+	             <p>Boost your communication with new languages and fluency tips.</p>
+	             <a href="#" class="btn-read-more">View Resource</a>
+	           </div>
+	         </div>
+	       </div>
+
+	       <!-- Card 5 — Technology -->
+	       <div class="col-6 col-md-3">
+	         <div class="category-card">
+	           <div class="card-img-wrap">
+	             <img src="./images/tech.png" alt="Language Learning" />
+	           </div>
+	           <div class="card-body-inner">
+	             <h6>Technology</h6>
+	             <p>Stay ahead with the latest gadgets, innovations, and tech skills.</p>
+	             <a href="#" class="btn-read-more">View Resource</a>
+	           </div>
+	         </div>
+	       </div>
+
+	       <!-- Card 6 — Study Skills -->
+	       <div class="col-6 col-md-3">
+	         <div class="category-card">
+	           <div class="card-img-wrap">
+	             <img src="./images/study.png" alt="Language Learning" />
+	           </div>
+	           <div class="card-body-inner">
+	             <h6>Study Skills</h6>
+	             <p>mprove focus, memory, and strategies to learn faster and smarter.</p>
+	             <a href="#" class="btn-read-more">View Resource</a>
+	           </div>
+	         </div>
+	       </div>
+
+	     </div>
+	   </div>
+	 </section>
+
+	 <hr class="section-divider">
+
+
+	 <!-- Resources Section -->
+	 <section id="resources">
+	   <div class="container">
+	 
+	     <!-- Header -->
+	     <div class="mb-5">
+	       <p class="section-label">Library</p>
+	       <h2 class="browse-label">Resources</h2>
+	       <p class="browse-desc">Browse our collection of free learning materials organized by subject.</p>
+	     </div>
+	 
+	     <div class="row g-5">
+	 
+	       <!-- Programming -->
+	       <div class="col-12 col-md-6 col-lg-3">
+	         <div class="resource-group">
+	           <p class="resource-group-title">Programming</p>
+	           <ul class="resource-list">
+	             <li>
+	               <a href="#">HTML &amp; CSS Beginner Guide</a>
+	               <span class="resource-type type-pdf">PDF</span>
+	             </li>
+	             <li>
+	               <a href="#">JavaScript Basics Tutorial</a>
+	               <span class="resource-type type-video">Video</span>
+	             </li>
+	           </ul>
+	         </div>
+	       </div>
+	 
+	       <!-- Mathematics -->
+	       <div class="col-12 col-md-6 col-lg-3">
+	         <div class="resource-group">
+	           <p class="resource-group-title">Mathematics</p>
+	           <ul class="resource-list">
+	             <li>
+	               <a href="#">Algebra Practice Worksheets</a>
+	               <span class="resource-type type-exercise">Exercise</span>
+	             </li>
+	             <li>
+	               <a href="#">Geometry Fundamentals Notes</a>
+	               <span class="resource-type type-notes">Notes</span>
+	             </li>
+	           </ul>
+	         </div>
+	       </div>
+	 
+	       <!-- Science -->
+	       <div class="col-12 col-md-6 col-lg-3">
+	         <div class="resource-group">
+	           <p class="resource-group-title">Science</p>
+	           <ul class="resource-list">
+	             <li>
+	               <a href="#">Introduction to Physics</a>
+	               <span class="resource-type type-video">Video</span>
+	             </li>
+	             <li>
+	               <a href="#">Biology Basics Study Material</a>
+	               <span class="resource-type type-notes">Notes</span>
+	             </li>
+	           </ul>
+	         </div>
+	       </div>
+	 
+	       <!-- Language Learning -->
+	       <div class="col-12 col-md-6 col-lg-3">
+	         <div class="resource-group">
+	           <p class="resource-group-title">Language Learning</p>
+	           <ul class="resource-list">
+	             <li>
+	               <a href="#">English Grammar Guide</a>
+	               <span class="resource-type type-pdf">PDF</span>
+	             </li>
+	             <li>
+	               <a href="#">Vocabulary Building Exercises</a>
+	               <span class="resource-type type-exercise">Exercise</span>
+	             </li>
+	           </ul>
+	         </div>
+	       </div>
+	 
+	     </div>
+	   </div>
+	 </section>
+
+
+	 <!-- Footer -->
+	 <section id="about">
+	 <footer id="contact" class="py-5" style="background: #0d0d1a; border-top: 1px solid rgba(0,247,255,0.15);">
+	   <div class="container">
+	     <div class="row g-4 align-items-start">
+
+	       <!-- LEFT: Mission Statement -->
+	       <div id="mission"class="col-12 col-md-6">
+	         <h3 class="footer-brand">StudySphere</h3>
+	         <p class="footer-text mt-3" style="font-size: 0.95rem; line-height: 1.8; max-width: 420px;">
+	           Our mission is to make quality education accessible to every student. We believe learning should be organized, efficient, and enjoyable — bringing the best resources together in one place so you can focus on what matters most: growing your knowledge.
+	         </p>
+	       </div>
+
+	       <!-- RIGHT: Contact -->
+	       <div class="col-12 col-md-6">
+	         <h5 class="class">Contact Us</h5>
+	         <p class="footer-text mt-3">📧 support@studysphere.com</p>
+	         <p class="footer-text">📍 Manila, Philippines</p>
+	         <p class="footer-text">📞 +63 912 345 6789</p>
+	       </div>
+
+	     </div>
+
+	     <!-- Bottom Bar -->
+	     <div class="row mt-4 pt-3 border-top border-secondary">
+	       <div class="col-12 text-center">
+	         <p class="footer-text mb-0">&copy; 2025 StudySphere. All rights reserved.</p>
+	       </div>
+	     </div>
+
+	   </div>
+	 </footer>
+	 </section>
+
+
+
+
+<script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
